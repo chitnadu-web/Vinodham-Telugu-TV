@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "news",
+      "name": "News",
+      "name_te": "వార్తలు"
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "name_te": "వినోదం"
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "name_te": "సినిమాలు"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "name_te": "సంగీతం"
+    },
+    {
+      "id": "devotional",
+      "name": "Devotional",
+      "name_te": "భక్తి"
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "name_te": "పిల్లలు"
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "name_te": "క్రీడలు"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "name_te": "విద్య"
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "name_te": "సాధారణం"
+    }
+  ]
+}
