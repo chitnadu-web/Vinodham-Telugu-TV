@@ -49,6 +49,10 @@ Each record follows [schema/channel.schema.json](schema/channel.schema.json). In
 - Re-check availability and metadata periodically.
 - Keep channel names and categories consistent; use stable IDs.
 
+## Current Telugu catalogue
+
+The Telugu dataset currently contains **132 channel records**. Of these, 44 records have matching entries in the Tata Play and/or Airtel Digital TV channel listings. Seven records also include an official broadcaster or authorised-platform watch page. These figures describe metadata references, not verified direct stream endpoints. See [SOURCE_AUDIT.md](SOURCE_AUDIT.md) for the source notes.
+
 ## Categories
 
 See [categories.json](categories.json) for the controlled category list.
