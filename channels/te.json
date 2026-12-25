@@ -433,12 +433,18 @@
       "category": "entertainment",
       "country": "IN",
       "source": {
-        "name": "Tata Play Smart Telugu channel list",
-        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        "name": "Tata Play Smart Telugu channel listing",
+        "url": "https://www.tataplaysmart.com/language/telugu"
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed in a TV provider channel directory; no public stream URL or redistribution permission has been established."
+      "notes": "Listed in a TV provider channel directory; no public stream URL or redistribution permission has been established.",
+      "sources": [
+        {
+          "name": "Tata Play Smart",
+          "url": "https://www.tataplaysmart.com/language/telugu"
+        }
+      ]
     },
     {
       "id": "star-maa",
@@ -796,7 +802,7 @@
       "id": "metro-tv",
       "name": "Metro TV",
       "language": "te",
-      "category": "general",
+      "category": "news",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
