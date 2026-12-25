@@ -50,7 +50,8 @@
     },
     "logo_url": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "description": "Logo image URL only when use is authorised; do not hotlink unlicensed artwork."
     },
     "stream_url": {
       "type": "string",
@@ -105,6 +106,37 @@
     },
     "notes": {
       "type": "string"
+    },
+    "official_watch_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Official broadcaster or authorised platform page; not necessarily a direct stream URL."
+    },
+    "provider_listings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
     }
   }
 }
