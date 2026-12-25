@@ -47,7 +47,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "atn-svbc",
@@ -117,7 +126,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "gospel-tv-india",
@@ -229,7 +247,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "yupptv-veda",
@@ -257,7 +284,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "vidya",
@@ -271,7 +307,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "etv-comedy",
@@ -313,7 +358,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "etv-telugu",
@@ -327,7 +386,17 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ],
+      "official_watch_url": "https://www.etvwin.com/"
     },
     {
       "id": "mahaa-max",
@@ -358,6 +427,20 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
+      "id": "rajvissatv",
+      "name": "Raj Vissa TV",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "Tata Play Smart Telugu channel list",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed in a TV provider channel directory; no public stream URL or redistribution permission has been established."
+    },
+    {
       "id": "star-maa",
       "name": "Star Maa",
       "language": "te",
@@ -369,7 +452,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "star-maa-gold",
@@ -383,7 +475,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "studio-yuva",
@@ -411,7 +517,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "telugu-one",
@@ -453,7 +568,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "zee-telugu",
@@ -467,7 +596,22 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ],
+      "official_watch_url": "https://www.zee5.com/tv-shows/lang/telugu"
     },
     {
       "id": "calvary-tv",
@@ -509,7 +653,22 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ],
+      "official_watch_url": "https://www.wavespb.com/live-channel/tv/dd-saptagiri/10600"
     },
     {
       "id": "dd-yadagiri",
@@ -523,7 +682,22 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ],
+      "official_watch_url": "https://www.wavespb.com/live-channel/tv/dd-yadagiri/10579"
     },
     {
       "id": "discovery-channel",
@@ -551,7 +725,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "etv-life",
@@ -565,7 +748,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "history-tv18",
@@ -607,7 +804,8 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "official_watch_url": "https://metrotvtelugu.com/"
     },
     {
       "id": "naaptol-telugu",
@@ -691,7 +889,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "sun-gemini-life",
@@ -705,7 +912,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "swara-sagar",
@@ -775,7 +991,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "cartoon-network",
@@ -873,7 +1098,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "etv-bal-bharat-telugu",
@@ -915,7 +1149,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "nickelodeon",
@@ -1013,7 +1261,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "mbc-2",
@@ -1055,7 +1317,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "studio-one",
@@ -1097,7 +1373,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "telugu-cinema-club",
@@ -1153,7 +1438,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "aditya-music",
@@ -1195,7 +1494,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "raj-musix-telugu",
@@ -1209,7 +1517,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "star-maa-music",
@@ -1223,7 +1545,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "sun-gemini-music",
@@ -1237,7 +1573,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "10-tv",
@@ -1251,7 +1596,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "4-sides-tv",
@@ -1363,7 +1717,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "anjali-tv",
@@ -1436,6 +1799,29 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
+      "id": "etv2",
+      "name": "ETV 2",
+      "language": "te",
+      "category": "news",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel list",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed in a TV provider channel directory; no public stream URL or redistribution permission has been established.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
+    },
+    {
       "id": "etv-andhra-pradesh",
       "name": "ETV Andhra Pradesh",
       "language": "te",
@@ -1447,7 +1833,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "etv-news",
@@ -1475,7 +1870,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "hmtv",
@@ -1489,7 +1898,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "inews",
@@ -1587,7 +2005,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "prime9-news",
@@ -1601,7 +2028,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "prime9-plus",
@@ -1629,7 +2065,21 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV",
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        },
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "sakshi-tv",
@@ -1643,7 +2093,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "siti-24x7",
@@ -1699,7 +2158,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "tv5-news",
@@ -1727,7 +2195,17 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ],
+      "official_watch_url": "https://www.zee5.com/live-tv/tv9-telugu/0-9-258"
     },
     {
       "id": "v6-news",
@@ -1741,7 +2219,31 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ],
+      "official_watch_url": "https://www.youtube.com/@V6NewsTelugu/live"
+    },
+    {
+      "id": "zeenewstelugu",
+      "name": "Zee News Telugu",
+      "language": "te",
+      "category": "news",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel list",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed in a TV provider channel directory; no public stream URL or redistribution permission has been established."
     },
     {
       "id": "zee-telugu-news",
@@ -1755,7 +2257,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Tata Play"
+      ],
+      "sources": [
+        {
+          "name": "Tata Play",
+          "url": "https://www.tataplay.com/dth/pack/telugu-regional"
+        }
+      ]
     },
     {
       "id": "sony-sports-ten-4-telugu",
@@ -1783,7 +2294,16 @@
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified.",
+      "provider_listings": [
+        "Airtel Digital TV"
+      ],
+      "sources": [
+        {
+          "name": "Airtel Digital TV",
+          "url": "https://www.airtel.in/plans/dth/telugu-channels"
+        }
+      ]
     },
     {
       "id": "star-sports-2",
