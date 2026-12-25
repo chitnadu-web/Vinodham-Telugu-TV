@@ -8,6 +8,1238 @@
   "updated_at": "2026-12-25",
   "channels": [
     {
+      "id": "aastha-telugu",
+      "name": "Aastha Telugu",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "aradana-tv",
+      "name": "Aradana TV",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "Tata Play Telugu channel listing",
+        "url": "https://www.tataplay.com/dth/pack/fta-telugu-regional"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "ashirwad",
+      "name": "Ashirwad",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "atn-svbc",
+      "name": "ATN SVBC",
+      "language": "te",
+      "category": "devotional",
+      "country": "CA",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "bhakthi-tv",
+      "name": "Bhakthi TV",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "chhaya-chitram-telugu",
+      "name": "Chhaya Chitram Telugu",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "cvr-om-spiritual",
+      "name": "CVR OM Spiritual",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "divyavani-tv",
+      "name": "Divyavani TV",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "gospel-tv-india",
+      "name": "Gospel TV India",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "hindu-dharmam",
+      "name": "Hindu Dharmam",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "mahaa-bhakti",
+      "name": "Mahaa Bhakti",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "nireekshana-tv",
+      "name": "Nireekshana TV",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "pmc-telugu",
+      "name": "PMC Telugu",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sai-tv-telugu",
+      "name": "Sai TV Telugu",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "subhavaartha-tv",
+      "name": "Subhavaartha TV",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "svbc",
+      "name": "SVBC",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "yupptv-veda",
+      "name": "YuppTV Veda",
+      "language": "te",
+      "category": "devotional",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "nipuna",
+      "name": "Nipuna",
+      "language": "te",
+      "category": "education",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "vidya",
+      "name": "Vidya",
+      "language": "te",
+      "category": "education",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "etv-comedy",
+      "name": "ETV Comedy",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-josh",
+      "name": "ETV Josh",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-plus",
+      "name": "ETV Plus",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-telugu",
+      "name": "ETV Telugu",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "mahaa-max",
+      "name": "Mahaa Max",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "mango-mobile-tv",
+      "name": "Mango Mobile TV",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-maa",
+      "name": "Star Maa",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-maa-gold",
+      "name": "Star Maa Gold",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "studio-yuva",
+      "name": "Studio Yuva",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sun-gemini-comedy",
+      "name": "Sun Gemini Comedy",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "telugu-one",
+      "name": "Telugu One",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "vanitha-tv",
+      "name": "Vanitha TV",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "vissa-tv",
+      "name": "Vissa TV",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "zee-telugu",
+      "name": "Zee Telugu",
+      "language": "te",
+      "category": "entertainment",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "calvary-tv",
+      "name": "Calvary TV",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "cvr-health",
+      "name": "CVR Health",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "dd-saptagiri",
+      "name": "DD Saptagiri",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "dd-yadagiri",
+      "name": "DD Yadagiri",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "discovery-channel",
+      "name": "Discovery Channel",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-abhiruchi",
+      "name": "ETV Abhiruchi",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "etv-life",
+      "name": "ETV Life",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "history-tv18",
+      "name": "History TV18",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "lok-tv",
+      "name": "LOK TV",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "metro-tv",
+      "name": "Metro TV",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "naaptol-telugu",
+      "name": "Naaptol Telugu",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "national-geographic",
+      "name": "National Geographic",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "national-geographic-wild",
+      "name": "National Geographic Wild",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "rakshana-tv",
+      "name": "Rakshana TV",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sony-bbc-earth",
+      "name": "Sony BBC Earth",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sun-gemini",
+      "name": "Sun Gemini",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sun-gemini-life",
+      "name": "Sun Gemini Life",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "swara-sagar",
+      "name": "Swara Sagar",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "t-sat-nipuna",
+      "name": "T-Sat Nipuna",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "t-sat-vidya",
+      "name": "T-Sat Vidya",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "tata-sky-english",
+      "name": "Tata Sky English",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "telugu-naaptol",
+      "name": "Telugu Naaptol",
+      "language": "te",
+      "category": "general",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "cartoon-network",
+      "name": "Cartoon Network",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "cartoon-network-hd",
+      "name": "Cartoon Network HD+",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "discovery-kids",
+      "name": "Discovery Kids",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "disney-channel",
+      "name": "Disney Channel",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "disney-junior",
+      "name": "Disney Junior",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "epic-kids",
+      "name": "Epic Kids",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-bal-bharat",
+      "name": "ETV Bal Bharat",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-bal-bharat-telugu",
+      "name": "ETV Bal Bharat Telugu",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "hungama-tv",
+      "name": "Hungama TV",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "kushi-tv",
+      "name": "Kushi TV",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "nickelodeon",
+      "name": "Nickelodeon",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "pogo",
+      "name": "Pogo",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sony-yay",
+      "name": "Sony Yay!",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "super-hungama",
+      "name": "Super Hungama",
+      "language": "te",
+      "category": "kids",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "cine-21",
+      "name": "Cine 21",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-cinema",
+      "name": "ETV Cinema",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "mbc-2",
+      "name": "MBC 2",
+      "language": "te",
+      "category": "movies",
+      "country": "MU",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sony-pix",
+      "name": "Sony Pix",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-maa-movies",
+      "name": "Star Maa Movies",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "studio-one",
+      "name": "Studio One +",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "studio-one-yuva",
+      "name": "Studio One Yuva",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sun-gemini-movies",
+      "name": "Sun Gemini Movies",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "telugu-cinema-club",
+      "name": "Telugu Cinema Club",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "tolly-tv",
+      "name": "Tolly TV",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "tollywood-movies",
+      "name": "Tollywood Movies",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "zee-cinemalu",
+      "name": "Zee Cinemalu",
+      "language": "te",
+      "category": "movies",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "aditya-music",
+      "name": "Aditya Music",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-beats",
+      "name": "ETV Beats",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "etv-music",
+      "name": "ETV Music",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "raj-musix-telugu",
+      "name": "Raj Musix Telugu",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-maa-music",
+      "name": "Star Maa Music",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sun-gemini-music",
+      "name": "Sun Gemini Music",
+      "language": "te",
+      "category": "music",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
       "id": "10-tv",
       "name": "10 TV",
       "language": "te",
@@ -48,6 +1280,20 @@
       "rights_status": "unknown",
       "status": "unverified",
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "4tv-news",
+      "name": "4TV News",
+      "language": "te",
+      "category": "news",
+      "country": "IN",
+      "source": {
+        "name": "Tata Play FTA Telugu Regional",
+        "url": "https://www.tataplay.com/dth/pack/fta-telugu-regional"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
     },
     {
       "id": "6-tv-telugu",
@@ -106,20 +1352,6 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "aastha-telugu",
-      "name": "Aastha Telugu",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "abn-andhra-jyoti",
       "name": "ABN Andhra Jyoti",
       "language": "te",
@@ -134,52 +1366,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "aditya-music",
-      "name": "Aditya Music",
-      "language": "te",
-      "category": "music",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "anjali-tv",
       "name": "Anjali TV",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "atn-svbc",
-      "name": "ATN SVBC",
-      "language": "te",
-      "category": "devotional",
-      "country": "CA",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "bhakthi-tv",
-      "name": "Bhakthi TV",
-      "language": "te",
-      "category": "devotional",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -232,220 +1422,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "calvary-tv",
-      "name": "Calvary TV",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "cartoon-network",
-      "name": "Cartoon Network",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "cartoon-network-hd",
-      "name": "Cartoon Network HD+",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "chhaya-chitram-telugu",
-      "name": "Chhaya Chitram Telugu",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "cine-21",
-      "name": "Cine 21",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "cvr-health",
-      "name": "CVR Health",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "cvr-news",
       "name": "CVR News",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "cvr-om-spiritual",
-      "name": "CVR OM Spiritual",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "dd-saptagiri",
-      "name": "DD Saptagiri",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "dd-yadagiri",
-      "name": "DD Yadagiri",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "discovery-channel",
-      "name": "Discovery Channel",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "discovery-kids",
-      "name": "Discovery Kids",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "disney-channel",
-      "name": "Disney Channel",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "disney-junior",
-      "name": "Disney Junior",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "divyavani-tv",
-      "name": "Divyavani TV",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "epic-kids",
-      "name": "Epic Kids",
-      "language": "te",
-      "category": "kids",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -470,136 +1450,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "etv-bal-bharat",
-      "name": "ETV Bal Bharat",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-bal-bharat-telugu",
-      "name": "ETV Bal Bharat Telugu",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-beats",
-      "name": "ETV Beats",
-      "language": "te",
-      "category": "music",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-cinema",
-      "name": "ETV Cinema",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-comedy",
-      "name": "ETV Comedy",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-josh",
-      "name": "ETV Josh",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-life",
-      "name": "ETV Life",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-music",
-      "name": "ETV Music",
-      "language": "te",
-      "category": "music",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "etv-news",
       "name": "ETV News",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "etv-plus",
-      "name": "ETV Plus",
-      "language": "te",
-      "category": "entertainment",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -624,80 +1478,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "etv-telugu",
-      "name": "ETV Telugu",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "gospel-tv-india",
-      "name": "Gospel TV India",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "hindu-dharmam",
-      "name": "Hindu Dharmam",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "history-tv18",
-      "name": "History TV18",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "hmtv",
       "name": "HMTV",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "hungama-tv",
-      "name": "Hungama TV",
-      "language": "te",
-      "category": "kids",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -722,95 +1506,11 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "kushi-tv",
-      "name": "Kushi TV",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "lok-tv",
-      "name": "LOK TV",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "mahaa-bhakti",
-      "name": "Mahaa Bhakti",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "mahaa-max",
-      "name": "Mahaa Max",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "mahaa-news",
       "name": "Mahaa News",
       "language": "te",
       "category": "news",
       "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "mango-mobile-tv",
-      "name": "Mango Mobile TV",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "mbc-2",
-      "name": "MBC 2",
-      "language": "te",
-      "category": "movies",
-      "country": "MU",
       "source": {
         "name": "TVChannel.world Telugu directory",
         "url": "https://tvchannel.world/language/telugu/"
@@ -834,66 +1534,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "metro-tv",
-      "name": "Metro TV",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "mojo-tv",
       "name": "Mojo TV",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "naaptol-telugu",
-      "name": "Naaptol Telugu",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "national-geographic",
-      "name": "National Geographic",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "national-geographic-wild",
-      "name": "National Geographic Wild",
-      "language": "te",
-      "category": "general",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -932,66 +1576,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "nickelodeon",
-      "name": "Nickelodeon",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "nireekshana-tv",
-      "name": "Nireekshana TV",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "ntv-telugu",
       "name": "NTV Telugu",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "pmc-telugu",
-      "name": "PMC Telugu",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "pogo",
-      "name": "Pogo",
-      "language": "te",
-      "category": "kids",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -1016,52 +1604,24 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "raj-musix-telugu",
-      "name": "Raj Musix Telugu",
+      "id": "prime9-plus",
+      "name": "Prime9 Plus",
       "language": "te",
-      "category": "music",
+      "category": "news",
       "country": "IN",
       "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
+        "name": "Tata Play Telugu channel listing",
+        "url": "https://www.tataplay.com/dth/pack/fta-telugu-regional"
       },
       "rights_status": "unknown",
       "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
     },
     {
       "id": "raj-news-telugu",
       "name": "Raj News Telugu",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "rakshana-tv",
-      "name": "Rakshana TV",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sai-tv-telugu",
-      "name": "Sai TV Telugu",
-      "language": "te",
-      "category": "devotional",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -1100,332 +1660,10 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "sonic",
-      "name": "Sonic",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sony-bbc-earth",
-      "name": "Sony BBC Earth",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sony-pix",
-      "name": "Sony Pix",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sony-yay",
-      "name": "Sony Yay!",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-maa",
-      "name": "Star Maa",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-maa-gold",
-      "name": "Star Maa Gold",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-maa-movies",
-      "name": "Star Maa Movies",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-maa-music",
-      "name": "Star Maa Music",
-      "language": "te",
-      "category": "music",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-sports-1-telugu",
-      "name": "Star Sports 1 Telugu",
-      "language": "te",
-      "category": "sports",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-sports-2",
-      "name": "Star Sports 2",
-      "language": "te",
-      "category": "sports",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "star-sports-2-telugu",
-      "name": "Star Sports 2 Telugu",
-      "language": "te",
-      "category": "sports",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "studio-one",
-      "name": "Studio One +",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "studio-one-yuva",
-      "name": "Studio One Yuva",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "studio-yuva",
-      "name": "Studio Yuva",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "subhavaartha-tv",
-      "name": "Subhavaartha TV",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sun-gemini",
-      "name": "Sun Gemini",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sun-gemini-comedy",
-      "name": "Sun Gemini Comedy",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sun-gemini-life",
-      "name": "Sun Gemini Life",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sun-gemini-movies",
-      "name": "Sun Gemini Movies",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "sun-gemini-music",
-      "name": "Sun Gemini Music",
-      "language": "te",
-      "category": "music",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "super-hungama",
-      "name": "Super Hungama",
-      "language": "te",
-      "category": "kids",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "sv6-news",
       "name": "SV6 News",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "svbc",
-      "name": "SVBC",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "swara-sagar",
-      "name": "Swara Sagar",
-      "language": "te",
-      "category": "general",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -1454,104 +1692,6 @@
       "name": "T News",
       "language": "te",
       "category": "news",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "t-sat-nipuna",
-      "name": "T-Sat Nipuna",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "t-sat-vidya",
-      "name": "T-Sat Vidya",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "tata-sky-english",
-      "name": "Tata Sky English",
-      "language": "te",
-      "category": "general",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "telugu-cinema-club",
-      "name": "Telugu Cinema Club",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "telugu-one",
-      "name": "Telugu One",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "tolly-tv",
-      "name": "Tolly TV",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "tollywood-movies",
-      "name": "Tollywood Movies",
-      "language": "te",
-      "category": "movies",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
@@ -1604,80 +1744,66 @@
       "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
     },
     {
-      "id": "vanitha-tv",
-      "name": "Vanitha TV",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "vissa-tv",
-      "name": "Vissa TV",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "yupptv-veda",
-      "name": "YuppTV Veda",
-      "language": "te",
-      "category": "devotional",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "zee-cinemalu",
-      "name": "Zee Cinemalu",
-      "language": "te",
-      "category": "movies",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
-      "id": "zee-telugu",
-      "name": "Zee Telugu",
-      "language": "te",
-      "category": "entertainment",
-      "country": "IN",
-      "source": {
-        "name": "TVChannel.world Telugu directory",
-        "url": "https://tvchannel.world/language/telugu/"
-      },
-      "rights_status": "unknown",
-      "status": "unverified",
-      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
-    },
-    {
       "id": "zee-telugu-news",
       "name": "Zee Telugu News",
       "language": "te",
       "category": "news",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "sony-sports-ten-4-telugu",
+      "name": "Sony Sports TEN 4 Telugu",
+      "language": "te",
+      "category": "sports",
+      "country": "IN",
+      "source": {
+        "name": "Airtel Digital TV Telugu channel listing",
+        "url": "https://www.airtel.in/plans/dth/telugu-channels"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Listed by a TV service provider; this does not verify a public stream or redistribution permission."
+    },
+    {
+      "id": "star-sports-1-telugu",
+      "name": "Star Sports 1 Telugu",
+      "language": "te",
+      "category": "sports",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-sports-2",
+      "name": "Star Sports 2",
+      "language": "te",
+      "category": "sports",
+      "country": "IN",
+      "source": {
+        "name": "TVChannel.world Telugu directory",
+        "url": "https://tvchannel.world/language/telugu/"
+      },
+      "rights_status": "unknown",
+      "status": "unverified",
+      "notes": "Directory listing only; stream availability and redistribution rights have not been verified."
+    },
+    {
+      "id": "star-sports-2-telugu",
+      "name": "Star Sports 2 Telugu",
+      "language": "te",
+      "category": "sports",
       "country": "IN",
       "source": {
         "name": "TVChannel.world Telugu directory",
